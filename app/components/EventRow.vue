@@ -21,7 +21,7 @@ const lightbox = useLightbox()
     @click="open = !open"
   >
     <!-- Date column: full-height vertical rule on the right -->
-    <div class="w-24 shrink-0 border-r border-black py-3 pl-4 pr-2 tabular-nums md:w-36 md:pl-6">
+    <div class="w-22 shrink-0 border-r border-black py-3 pl-2 pr-2 tabular-nums md:w-33 md:pl-3">
       {{ formatDate(date) }}
     </div>
 
@@ -57,7 +57,7 @@ const lightbox = useLightbox()
     </div>
 
     <!-- Location column: full-height vertical rule on the left -->
-    <div class="w-20 shrink-0 border-l border-black py-3 pl-2 pr-4 text-right md:w-28 md:pr-6">
+    <div class="w-18 shrink-0 border-l border-black py-3 pl-2 pr-2 text-right md:w-25 md:pr-3">
       {{ location }}
     </div>
   </article>
