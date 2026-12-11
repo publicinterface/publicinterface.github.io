@@ -35,7 +35,7 @@ html {
 
 /* Minimal prose for markdown pages */
 .prose-pi h1 { font-size: 1.5rem; font-weight: 600; margin: 0 0 2rem; text-transform: uppercase; letter-spacing: 0.02em; }
-.prose-pi h2 { font-size: 0.875rem; font-weight: 600; margin: 3rem 0 1rem; padding-top: 0.75rem; border-top: 1px solid #000; text-transform: uppercase; letter-spacing: 0.04em; }
+.prose-pi h2 { font-size: 0.875rem; font-weight: 600; margin: 2.5rem 0 1rem; text-transform: uppercase; letter-spacing: 0.04em; }
 .prose-pi h3 { font-weight: 600; margin: 2rem 0 0.75rem; }
 .prose-pi p { margin: 0 0 1rem; line-height: 1.55; }
 .prose-pi a { text-decoration: underline; text-underline-offset: 3px; }

@@ -13,7 +13,7 @@ useHead({ title: `${page.value.title} — Public Interface` })
 </script>
 
 <template>
-  <article class="border-t border-black px-4 pb-6 pt-6 md:px-6">
+  <article class="px-4 pb-6 pt-2 md:px-6">
     <div class="prose-pi max-w-2xl">
       <ContentRenderer v-if="page" :value="page" />
     </div>

@@ -15,7 +15,7 @@ const lightbox = useLightbox()
 </script>
 
 <template>
-  <article class="border-t border-black">
+  <article class="border-t border-black first:border-t-0">
     <button
       type="button"
       class="grid w-full cursor-pointer grid-cols-[5.5rem_1fr_auto] gap-4 px-4 py-3 text-left uppercase tracking-wide md:grid-cols-[8rem_1fr_6rem] md:px-6"
