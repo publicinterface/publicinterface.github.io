@@ -6,7 +6,7 @@ defineProps<{ error: NuxtError }>()
 <template>
   <div class="font-sans text-sm">
     <SiteHeader />
-    <main class="px-4 py-3 uppercase tracking-wide md:px-6">
+    <main class="px-2 py-3 uppercase tracking-wide md:px-3">
       <p>{{ error.statusCode }} — {{ error.statusMessage || 'Error' }}</p>
       <button class="mt-4 underline underline-offset-4" @click="clearError({ redirect: '/' })">← Home</button>
     </main>

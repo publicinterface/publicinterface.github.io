@@ -39,7 +39,7 @@ watch(() => route.fullPath, close)
       >
       <button
         type="button"
-        class="absolute right-4 top-4 uppercase tracking-wide hover:underline md:right-6"
+        class="absolute right-2 top-4 uppercase tracking-wide hover:underline md:right-3"
         @click.stop="close"
       >
         Close

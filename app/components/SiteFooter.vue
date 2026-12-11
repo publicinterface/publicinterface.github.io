@@ -79,7 +79,7 @@ onBeforeUnmount(() => observer?.disconnect())
 </script>
 
 <template>
-  <footer ref="footerEl" class="fixed inset-x-0 bottom-0 z-40 border-t border-black bg-white px-4 pt-3 uppercase tracking-wide md:px-6">
+  <footer ref="footerEl" class="fixed inset-x-0 bottom-0 z-40 border-t border-black bg-white px-2 pt-3 uppercase tracking-wide md:px-3">
     <div class="flex items-start justify-between gap-4 md:gap-6">
       <form class="flex min-w-0 flex-1 items-start gap-3" novalidate @submit.prevent="onSubmit">
         <label for="newsletter-email" class="shrink-0">Newsletter:</label>
