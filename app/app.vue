@@ -1,9 +1,10 @@
 <template>
-  <div class="flex min-h-screen flex-col font-sans text-sm">
+  <div class="min-h-screen font-sans text-sm">
     <SiteHeader />
-    <main class="flex-1">
+    <main class="pb-24">
       <NuxtPage />
     </main>
     <SiteFooter />
+    <Lightbox />
   </div>
 </template>

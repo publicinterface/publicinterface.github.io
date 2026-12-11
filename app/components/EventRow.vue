@@ -5,13 +5,13 @@ const props = defineProps<{
   date: string
   location: string
   image: string
-  description: string
   defaultOpen?: boolean
   eager?: boolean
 }>()
 
 const open = ref(!!props.defaultOpen)
 const panelId = `event-panel-${props.slug}`
+const lightbox = useLightbox()
 </script>
 
 <template>
@@ -28,37 +28,25 @@ const panelId = `event-panel-${props.slug}`
       <span class="text-right">{{ location }}</span>
     </button>
 
-    <div
-      :id="panelId"
-      class="grid transition-[grid-template-rows] duration-500 ease-out"
-      :class="open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'"
-      :inert="!open || undefined"
-    >
-      <div class="overflow-hidden">
-        <div class="grid gap-4 px-4 pb-6 pt-1 md:grid-cols-[8rem_1fr_6rem] md:px-6">
-          <div class="hidden md:block" />
-          <div class="flex flex-col gap-4 md:flex-row md:items-end md:gap-6">
-            <NuxtLink :to="`/events/${slug}`" class="block w-full max-w-md shrink-0">
-              <NuxtImg
-                :src="image"
-                :alt="title"
-                width="800"
-                height="1000"
-                sizes="xs:100vw sm:100vw md:448px"
-                format="webp"
-                :loading="eager ? 'eager' : 'lazy'"
-                class="aspect-[4/5] w-full bg-neutral-200 object-cover"
-              />
-            </NuxtLink>
-            <div class="max-w-sm">
-              <p class="mb-3 leading-relaxed">{{ description }}</p>
-              <NuxtLink :to="`/events/${slug}`" class="uppercase tracking-wide underline underline-offset-4 hover:no-underline">
-                View →
-              </NuxtLink>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div v-show="open" :id="panelId" class="grid px-4 pb-6 pt-1 md:grid-cols-[8rem_1fr] md:gap-4 md:px-6">
+      <div class="hidden md:block" />
+      <button
+        type="button"
+        class="block w-full max-w-md cursor-zoom-in"
+        :aria-label="`Enlarge image: ${title}`"
+        @click="lightbox.open({ src: image, alt: title })"
+      >
+        <NuxtImg
+          :src="image"
+          :alt="title"
+          width="800"
+          height="1000"
+          sizes="xs:100vw sm:100vw md:448px"
+          format="webp"
+          :loading="eager ? 'eager' : 'lazy'"
+          class="aspect-[4/5] w-full bg-neutral-200 object-cover"
+        />
+      </button>
     </div>
   </article>
 </template>

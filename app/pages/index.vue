@@ -14,8 +14,7 @@ const { data: events } = await useAsyncData('events', () =>
       :date="event.date"
       :location="event.location"
       :image="event.image"
-      :description="event.description"
-      :default-open="i < 10"
+      :default-open="i < 3"
       :eager="i < 2"
     />
   </section>
