@@ -18,7 +18,7 @@ const lightbox = useLightbox()
   <article class="border-t border-black">
     <button
       type="button"
-      class="grid w-full cursor-pointer grid-cols-[5.5rem_1fr_auto] gap-4 px-4 py-3 text-left uppercase tracking-wide hover:bg-black hover:text-white md:grid-cols-[8rem_1fr_6rem] md:px-6"
+      class="grid w-full cursor-pointer grid-cols-[5.5rem_1fr_auto] gap-4 px-4 py-3 text-left uppercase tracking-wide md:grid-cols-[8rem_1fr_6rem] md:px-6"
       :aria-expanded="open"
       :aria-controls="panelId"
       @click="open = !open"
