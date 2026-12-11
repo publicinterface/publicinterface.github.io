@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen font-sans text-sm">
+  <div class="font-sans text-sm">
     <SiteHeader />
     <main class="pb-[var(--footer-h,54px)]">
       <NuxtPage />

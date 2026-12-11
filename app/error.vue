@@ -4,7 +4,7 @@ defineProps<{ error: NuxtError }>()
 </script>
 
 <template>
-  <div class="min-h-screen font-sans text-sm">
+  <div class="font-sans text-sm">
     <SiteHeader />
     <main class="border-t border-black px-4 py-3 uppercase tracking-wide md:px-6">
       <p>{{ error.statusCode }} — {{ error.statusMessage || 'Error' }}</p>
