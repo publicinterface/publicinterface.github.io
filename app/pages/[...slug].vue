@@ -14,7 +14,7 @@ useHead({ title: `${page.value.title} — Public Interface` })
 
 <template>
   <article class="border-t border-black px-4 pb-6 pt-6 md:px-6">
-    <div class="prose-pi max-w-2xl md:ml-[9rem]">
+    <div class="prose-pi max-w-2xl">
       <ContentRenderer v-if="page" :value="page" />
     </div>
   </article>
