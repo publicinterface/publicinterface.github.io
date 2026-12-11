@@ -65,3 +65,6 @@ html {
   75% { content: "..."; }
 }
 .pi-dots::after { content: ""; animation: pi-dots 1.2s steps(1) infinite; }
+/* No extra top gap when a page starts with a section heading */
+.prose-pi > :first-child > :first-child,
+.prose-pi > :first-child { margin-top: 0; }

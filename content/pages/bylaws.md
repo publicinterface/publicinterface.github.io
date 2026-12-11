@@ -2,8 +2,6 @@
 title: Bylaws
 ---
 
-# Public Interface Society Constitution and Bylaws
-
 ## Constitution
 
 The purposes of the society are to:
