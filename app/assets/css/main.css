@@ -10,6 +10,12 @@ html {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Black-and-white keyboard focus instead of the browser's blue ring */
+:focus-visible {
+  outline: 1px solid #000;
+  outline-offset: 2px;
+}
+
 ::selection {
   background: #000;
   color: #fff;
