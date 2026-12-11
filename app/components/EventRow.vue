@@ -28,13 +28,13 @@ const lightbox = useLightbox()
       <span class="text-right">{{ location }}</span>
     </button>
 
-    <div v-show="open" :id="panelId" class="grid px-4 pb-6 pt-1 md:grid-cols-[8rem_1fr] md:gap-4 md:px-6">
+    <div v-show="open" :id="panelId" class="grid cursor-pointer px-4 pb-6 pt-1 md:grid-cols-[8rem_1fr] md:gap-4 md:px-6" @click="open = false">
       <div class="hidden md:block" />
       <button
         type="button"
-        class="block w-full max-w-md cursor-zoom-in"
+        class="block w-full max-w-md cursor-pointer"
         :aria-label="`Enlarge image: ${title}`"
-        @click="lightbox.open({ src: image, alt: title })"
+        @click.stop="lightbox.open({ src: image, alt: title })"
       >
         <NuxtImg
           :src="image"

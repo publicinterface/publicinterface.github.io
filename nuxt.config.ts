@@ -8,7 +8,7 @@ const lightboxRoutes = readdirSync('public/images/events')
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-01',
-  modules: ['@nuxt/content', '@nuxt/image'],
+  modules: ['@nuxt/content', '@nuxt/image', '@vee-validate/nuxt', '@formkit/auto-animate/nuxt'],
   css: ['~/assets/css/main.css'],
   vite: { plugins: [tailwindcss()] },
   app: {

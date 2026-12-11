@@ -10,4 +10,7 @@ Its purposes are to provide an opportunity for artists to show their work, and t
 
 The society organizes exhibitions, screenings, readings, talks and other public programs. Events are listed on the [home page](/).
 
-Read the society's [constitution and bylaws](/bylaws).
+## Society
+
+- [Constitution and Bylaws](/bylaws)
+- [Instagram](https://www.instagram.com/public.interface)

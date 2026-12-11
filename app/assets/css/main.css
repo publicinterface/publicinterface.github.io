@@ -44,3 +44,18 @@ html {
 .prose-pi li { margin-bottom: 0.25rem; }
 .prose-pi strong { font-weight: 600; }
 .prose-pi h2 a, .prose-pi h3 a { text-decoration: none; }
+
+/* Newsletter submit animation */
+@keyframes pi-progress {
+  from { left: -33%; }
+  to { left: 100%; }
+}
+.pi-progress { animation: pi-progress 0.9s ease-in-out infinite; }
+
+@keyframes pi-dots {
+  0% { content: ""; }
+  25% { content: "."; }
+  50% { content: ".."; }
+  75% { content: "..."; }
+}
+.pi-dots::after { content: ""; animation: pi-dots 1.2s steps(1) infinite; }

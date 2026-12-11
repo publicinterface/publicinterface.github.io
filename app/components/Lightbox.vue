@@ -24,7 +24,7 @@ watch(() => route.fullPath, close)
   <Teleport to="body">
     <div
       v-if="current"
-      class="fixed inset-0 z-50 flex cursor-zoom-out items-center justify-center bg-white/40 p-4 backdrop-blur-xl md:p-12"
+      class="fixed inset-0 z-50 flex cursor-pointer items-center justify-center bg-white/40 p-4 backdrop-blur-xl md:p-12"
       role="dialog"
       aria-modal="true"
       :aria-label="current.alt"
