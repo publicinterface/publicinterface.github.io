@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  background: #fff;
+  color: #000;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #000;
+  color: #fff;
+}
+
+/* Blur page transition */
+.blur-enter-active,
+.blur-leave-active {
+  transition: opacity 0.35s ease, filter 0.35s ease;
+}
+.blur-enter-from,
+.blur-leave-to {
+  opacity: 0;
+  filter: blur(12px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blur-enter-active,
+  .blur-leave-active {
+    transition: none;
+  }
+}
+
+/* Minimal prose for markdown pages */
+.prose-pi h1 { font-size: 1.5rem; font-weight: 600; margin: 0 0 2rem; text-transform: uppercase; letter-spacing: 0.02em; }
+.prose-pi h2 { font-size: 0.875rem; font-weight: 600; margin: 3rem 0 1rem; padding-top: 0.75rem; border-top: 1px solid #000; text-transform: uppercase; letter-spacing: 0.04em; }
+.prose-pi h3 { font-weight: 600; margin: 2rem 0 0.75rem; }
+.prose-pi p { margin: 0 0 1rem; line-height: 1.55; }
+.prose-pi a { text-decoration: underline; text-underline-offset: 3px; }
+.prose-pi a:hover { text-decoration: none; }
+.prose-pi ul, .prose-pi ol { margin: 0 0 1rem 1.25rem; list-style: disc; }
+.prose-pi li { margin-bottom: 0.25rem; }
+.prose-pi strong { font-weight: 600; }
+.prose-pi h2 a, .prose-pi h3 a { text-decoration: none; }

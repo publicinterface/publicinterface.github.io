@@ -292,3 +292,19 @@ Make their work available for public and civic functions
 (c) if the president and vice-president are both unable to provide signatures, by any 2 other directors, or
 
 (d) in any case, by one or more individuals authorized by the Board to sign the record on behalf of the Society.
+---
+
+## Website development
+
+The site is a static [Nuxt 4](https://nuxt.com) app that uses Nuxt Content, Nuxt Image and Tailwind CSS. It deploys to GitHub Pages via `.github/workflows/deploy.yml`.
+
+```sh
+pnpm install
+pnpm dev          # http://localhost:3000
+pnpm generate     # static build -> .output/public
+```
+
+- Events: `content/events/*.yml` (title, date, location, image, description)
+- Pages: `content/pages/*.md` (served at `/<name>`, e.g. `/bylaws`)
+- Images: `public/images/events/`
+- `pnpm placeholders` regenerates the 30 placeholder events and images. This overwrites `content/events` and `public/images/events`.
