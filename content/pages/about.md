@@ -2,8 +2,6 @@
 title: Info
 ---
 
-# Info
-
 Public Interface is a member-funded society.
 
 Its purposes are to provide an opportunity for artists to show their work, and to make their work available for public and civic functions.
