@@ -5,7 +5,8 @@ const { data: events } = await useAsyncData('events', () =>
 </script>
 
 <template>
-  <section class="border-b border-black">
+  <!-- no bottom border: the fixed footer's top border closes the list -->
+  <section>
     <EventRow
       v-for="(event, i) in events"
       :key="event.id"

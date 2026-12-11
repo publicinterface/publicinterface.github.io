@@ -1,7 +1,7 @@
 <template>
   <div class="min-h-screen font-sans text-sm">
     <SiteHeader />
-    <main class="pb-28">
+    <main class="pb-[var(--footer-h,54px)]">
       <NuxtPage />
     </main>
     <SiteFooter />

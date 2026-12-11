@@ -65,10 +65,21 @@ const message = computed<{ text: string, tone: 'error' | 'ok' } | null>(() => {
 })
 
 const submitting = computed(() => status.value === 'submitting')
+
+// Expose the fixed footer's exact height as --footer-h so <main> reserves exactly that much space.
+const footerEl = ref<HTMLElement>()
+let observer: ResizeObserver | undefined
+onMounted(() => {
+  const set = () => document.documentElement.style.setProperty('--footer-h', `${footerEl.value!.offsetHeight}px`)
+  observer = new ResizeObserver(set)
+  observer.observe(footerEl.value!)
+  set()
+})
+onBeforeUnmount(() => observer?.disconnect())
 </script>
 
 <template>
-  <footer class="fixed inset-x-0 bottom-0 z-40 border-t border-black bg-white px-4 pt-3 uppercase tracking-wide md:px-6">
+  <footer ref="footerEl" class="fixed inset-x-0 bottom-0 z-40 border-t border-black bg-white px-4 pt-3 uppercase tracking-wide md:px-6">
     <div class="flex items-start justify-between gap-4 md:gap-6">
       <form class="flex min-w-0 flex-1 items-start gap-3" novalidate @submit.prevent="onSubmit">
         <label for="newsletter-email" class="shrink-0">Newsletter:</label>
